@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://unpkg.com/typewriter-effect@3/dist/core.js"></script>
     <link rel="stylesheet" href ="src/style.css"/>
     <title>AI poem generator</title>
 </head>
@@ -12,20 +13,17 @@
   <h1>  AI french poem generator</h1>
 </header>
 <main>
-    <form>
+    <form id= "poem-generator-form" >
         <input type="text" placeholder="Enter the topic of the french poem"
         autofocus
         required
         autocomplete="off"
-        class="instructions"/>
-        <input class="submit-button" type="submit"/>
+        class="instructions" />
+        <input class="submit-button" type="submit" /> 
     </form>
 </main>
-    <div class="poem">
-        Dans tes yeux, je vois la lumière
-        <br/>
-        Dans ton sourire, je trouve la paix
-    </div>
+    <div class="poem" id="poem">
+        </div>
 
     <script src ="src/index.js"></script>
     <footer>  
